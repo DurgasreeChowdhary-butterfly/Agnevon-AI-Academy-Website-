@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Apply · Agnevon AI Developer Bootcamp</title>
+<meta name="description" content="Apply for the next cohort of the Agnevon AI Developer Bootcamp or book a free demo class.">
+<link rel="icon" href="agnevon-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Agnevon AI Academy home"><img src="agnevon-logo.png" alt="Agnevon — Beyond the Expected." width="187" height="40"></a>
+    <ul class="links" id="links"></ul>
+    <a class="btn btn-p" href="apply.html">Apply now</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile"></nav>
+
+<main>
+<!-- APPLY -->
+<section class="band soft" id="apply">
+  <div class="wrap apply">
+    <div class="rv">
+      <span class="tag">Apply</span>
+      <h2>Apply for the next cohort, or try a <span class="gt">free demo class</span> first.</h2>
+      <p class="lede">Because each cohort is capped at 10, we speak with every applicant before confirming a place. It's a short conversation about your background and goals, not a test.</p>
+      <ol class="steps3"><li><span class="k">1</span><div><b>Share your details</b>Fill in the form; it takes about a minute.</div></li><li><span class="k">2</span><div><b>Send them on WhatsApp</b>Your details are prepared as a message to the Academy.</div></li><li><span class="k">3</span><div><b>Have a short call</b>We confirm cohort dates, fit and payment option with you.</div></li></ol>
+      <div class="contact"><span>Prefer to message directly?</span><span>WhatsApp: <a href="https://wa.me/919080134783">+91 90801 34783</a></span><span>Instagram: <a href="https://instagram.com/agnevon.ai.academy">@agnevon.ai.academy</a></span></div>
+    </div>
+    <form id="form" novalidate class="rv">
+      <div class="full intent" role="radiogroup" aria-label="I want to">
+        <label><input type="radio" name="intent" value="apply" id="i-apply" checked> Apply for the next cohort</label>
+        <label><input type="radio" name="intent" value="demo" id="i-demo"> Attend a free demo class</label>
+      </div>
+      <label id="f-name">Full name<input id="name" name="name" autocomplete="name" required><span class="em"></span></label>
+      <label id="f-phone">WhatsApp number<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="10-digit mobile"><span class="em"></span></label>
+      <label id="f-email" class="full">Email<input id="email" name="email" type="email" autocomplete="email" required><span class="em"></span></label>
+      <label id="f-status">I am currently<select id="status" name="status" required><option value="">Select</option><option>B.Tech CSE / IT student</option><option>AI / ML student</option><option>Diploma student</option><option>MCA student</option><option>Final-year student</option><option>Recent graduate</option><option>Early-career developer</option><option>Other</option></select><span class="em"></span></label>
+      <label id="f-exp">Programming experience<select id="exp" name="exp" required><option value="">Select</option><option>None yet</option><option>Some Python basics</option><option>Comfortable with another language</option><option>Working developer</option></select><span class="em"></span></label>
+      <label class="full"><span>What do you want to build or achieve? <span style="color:var(--mute);font-weight:400">(optional)</span></span><textarea id="goal" name="goal"></textarea></label>
+      <label class="agree full" id="f-agree"><input type="checkbox" id="agree"> I can attend Saturday and Sunday live sessions and complete weekly assignments.</label>
+      <button class="btn btn-p full" type="submit" id="submit">Apply for the Next Cohort <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer style="padding-left:var(--pad);padding-right:var(--padr)">
+  <div class="wrap">
+    <div><img src="agnevon-logo.png" alt="Agnevon — Beyond the Expected." width="215" height="46"><p style="margin-top:16px;font-size:14.5px;max-width:36ch">AI Developer Bootcamp by Agnevon AI Academy. Live, small-cohort training from Python fundamentals to deployed AI applications.</p></div>
+    <div><h4>Programme</h4><ul><li><a href="curriculum.html">Curriculum</a></li><li><a href="projects.html">Projects</a></li><li><a href="curriculum.html#method">Learning method</a></li><li><a href="instructor.html">Instructor</a></li></ul></div>
+    <div><h4>Decide</h4><ul><li><a href="compare.html">Comparison</a></li><li><a href="fees.html">Fees</a></li><li><a href="fees.html#faqs">FAQs</a></li><li><a href="apply.html">Apply</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="https://wa.me/919080134783">WhatsApp +91 90801 34783</a></li><li><a href="https://instagram.com/agnevon.ai.academy">Instagram @agnevon.ai.academy</a></li><li>100% online · India</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Agnevon. Agnevon AI Academy. All rights reserved.</span><span>No placement, job, salary or internship is guaranteed.</span></div>
+</footer>
+
+<div class="mbar" id="mbar"><span><b>₹14,999</b>12 weeks · max 10</span><a class="btn btn-p" href="apply.html">Apply now</a></div>
+<dialog id="dlg" aria-labelledby="dlgT"></dialog>
+<script src="assets/site.js"></script>
+</body>
+</html>
